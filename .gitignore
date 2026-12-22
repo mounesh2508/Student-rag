@@ -1,7 +1,22 @@
+# Virtual environment
 .venv/
+
+# Environment variables and secrets
 .env
+.env.*
+
+# Python cache
 __pycache__/
-*.pyc
+*.py[cod]
+
+# Testing and linting
 .pytest_cache/
 .ruff_cache/
+
+# ChromaDB
 chroma_db/
+
+# Build files
+dist/
+build/
+*.egg-info/
