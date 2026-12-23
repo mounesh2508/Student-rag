@@ -14,6 +14,10 @@ dependencies = [
     "python-docx",
     "groq",
     "python-dotenv",
+    "langchain>=1.7.1",
+    "langchain-huggingface>=1.3.0",
+    "langchain-chroma>=1.2.0",
+    "langchain-groq>=1.2.1",
 ]
 
 [dependency-groups]
